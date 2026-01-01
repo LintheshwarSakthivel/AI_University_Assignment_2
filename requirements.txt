@@ -1,0 +1,11 @@
+google-adk
+litellm
+langchain
+langchain-core
+langchain-community
+pymupdf
+langchain-text-splitters
+langchain-huggingface
+chromadb
+langchain-chroma
+sentence_transformers
